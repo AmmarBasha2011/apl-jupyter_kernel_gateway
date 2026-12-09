@@ -1,20 +1,20 @@
 {
-  "name": "jupyter_kernel_gateway",
-  "package": "jupyter-kernel-gateway",
-  "version": "1.0.0",
-  "title": "مكتبة jupyter_kernel_gateway — مكتبة kernel_gateway للغة APL للغة APL",
-  "description": "مكتبة kernel_gateway للغة APL. كلمات عربية للغة APL تلف حزمة kernel_gateway.",
-  "entry": "jupyter_kernel_gateway_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jupyter-kernel-gateway"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jupyter_kernel_gateway"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jupyter_kernel_gateway"
+ "name": "jupyter_kernel_gateway",
+ "package": "jupyter-kernel-gateway",
+ "version": "1.0.0",
+ "title": "مكتبة jupyter_kernel_gateway للغة APL",
+ "description": "مكتبة kernel_gateway للغة APL. كلمات عربية للغة APL تلف حزمة kernel_gateway.",
+ "entry": "jupyter_kernel_gateway_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jupyter-kernel-gateway"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jupyter_kernel_gateway"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jupyter_kernel_gateway"
 }
